@@ -4,7 +4,7 @@
 
 A console application that stores, organizes, updates and retrieves student records using Python's built-in data structures — **strings, lists, tuples, sets and dictionaries** — integrated into one system.
 
-- **Author:** Khushi Pansare (Roll No. 48)
+- **Author:** Omkar Maruti Karad (Roll No=15)
 - **Language:** Python 3.8+ (standard library only)
 
 ## Features
